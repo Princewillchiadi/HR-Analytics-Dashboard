@@ -101,4 +101,5 @@ Key relationships:
 ---
 
 ##  Dashboard Preview
-![HR Analytics Dashboard](dashboard-preview.png)
+
+[HR Analytics Dashboard](https://github.com/Princewillchiadi/HR-Analytics-Dashboard)
